@@ -43,16 +43,34 @@ docs/
     vehicle_model.md    QCar 2 scale, dimensions and sensors (from the QLabs docs)
 ```
 
+## Configure your PC for QLabs
+
+Before using this repository, set up your computer with the Quanser Academic
+Resources. Follow the
+[Computer Setup guide](https://github.com/quanser/Quanser_Academic_Resources/blob/dev-windows/docs/pc_setup.md)
+and the scripts in the
+[`1_setup` folder](https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/1_setup).
+In short, on Windows:
+
+1. Install Quanser Interactive Labs (QLabs) and a standalone Python 3.11 to
+   3.14 installer (with "Add Python to PATH" selected).
+2. Run `step_1_check_requirements.bat` to confirm what is installed.
+3. Run `configure_python.bat`. It installs `quanser-api` and the Python
+   requirements, and sets the `QAL_DIR`, `RTMODELS_DIR` and `PYTHONPATH`
+   environment variables that make `qvl`, `pal` and the QLabs real-time
+   models available.
+4. Restart the computer.
+
+The guide is the reference for these steps; check it for the current
+supported versions.
+
 ## Setup
 
-1. Install QLabs and open the **Plane** open world for the QCar 2.
-2. Install the Quanser Python packages (`quanser-api` and its companions) and
-   make sure the `qvl` (QLabs) and `pal` (Quanser hardware abstraction) Python
-   libraries are importable. Both come with the Quanser academic resources.
-3. Set the `RTMODELS_DIR` environment variable to the folder that holds the
-   QLabs real-time models. The spawn scripts start the QCar 2 model from
-   there.
-4. Install the remaining packages:
+1. Complete [Configure your PC for QLabs](#configure-your-pc-for-qlabs). After
+   it, `import qvl` and `import pal` work in Python and `RTMODELS_DIR` points
+   to the folder the spawn scripts start the QCar 2 model from.
+2. Open QLabs and choose the **Plane** open world for the QCar 2.
+3. Install the remaining packages:
 
    ```
    python -m pip install -r requirements.txt
