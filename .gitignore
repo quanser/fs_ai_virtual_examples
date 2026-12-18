@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+runs/
+spawn_world/current_layout.json
+*.mp4

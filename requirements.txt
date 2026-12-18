@@ -1,0 +1,7 @@
+numpy>=1.26
+opencv-python>=4.8
+matplotlib>=3.8
+# Also required, from the Quanser resources (not on PyPI here):
+#   quanser-api and its companion packages (Quanser SDK)
+#   qvl  (QLabs Python library)
+#   pal  (Quanser hardware abstraction library)
